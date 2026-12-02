@@ -16,3 +16,9 @@ Issues with using the MLL (instead of CGIO):
 ## cgns-rust
 
 Rust wrapper around cgns-sys.
+
+## License
+
+This project is licensed under the [MIT license](LICENSE).
+
+`cgns-sys` builds and statically links the CGNS MLL (unless the `dynamic` feature is enabled), which is distributed under the [zlib license](cgns-sys/LICENSE-CGNS.txt).
